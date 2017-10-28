@@ -1,4 +1,4 @@
-                               Sentimental Analysis on Twitter
+### **SENTIMENTAL ANALYSIS ON TWITTER TWEETS**
 
 
 **ABSTRACT:**
@@ -32,15 +32,18 @@ In today’s world, Social Networking websites like Twitter, Facebook, Tumbler, 
 2. pip3 install textblob
 3. pip3 install nltk
 4. In terminal python3
->>>import nltk
->>>nltk.download(“stopwords”)
->>>nltk.download(“punkt”)
+
+*   import nltk
+*   nltk.download(“stopwords”)
+*   nltk.download(“punkt”)
 
 **LIBRARIES USED:**
 
 **TEXT BLOB:**
 
 TextBlob is text processing Python library. The sentiment property returns a named tuple of the form Sentiment (polarity, subjectivity). The polarity score is a float within the range [-1.0, 1.0]. The subjectivity is a float within the range [0.0, 1.0] where 0.0 is very objective and 1.0 is very subjective.
+
+
 
 **TWEEPY**:
 
