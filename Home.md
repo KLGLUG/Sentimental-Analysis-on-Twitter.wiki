@@ -41,10 +41,10 @@ In today’s world, Social Networking websites like Twitter, Facebook, Tumbler, 
 
 **TEXT BLOB:**
 
-TextBlob is text processing Python library. The sentiment property returns a named tuple of the form Sentiment (polarity, subjectivity). The polarity score is a float within the range [-1.0, 1.0]. The subjectivity is a float within the range [0.0, 1.0] where 0.0 is very objective and 1.0 is very subjective.
-
-
-
+ TextBlob is a Python (2 and 3) library for processing textual data. It provides a simple API for diving into common natural language processing (NLP) tasks such as part-of-speech tagging, noun phrase extraction, sentiment analysis, classification, translation, and more. The sentiment property returns a named tuple of the form Sentiment (polarity, subjectivity). The polarity score is a float within the range [-1.0, 1.0]. The subjectivity is a float within the range [0.0, 1.0] where 0.0 is very objective and 1.0 is very subjective. 
+TextBlob will attempt to detect the language. You can specify the source language explicitly, like so. Raises Translator Error if the TextBlob cannot be translated into the requested language or Not Translated if the translated result is the same as the input string.
+Text blob contains analysed data sets which has positive and negativity based on polarity range which helps for the users to find  polarity and subjective when sentence is given.    
+ 
 **TWEEPY**:
 
 With tweepy, it's possible to get any object and use any method that the official Twitter API offers.
