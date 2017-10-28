@@ -77,6 +77,7 @@ Stopwords are words that are generally considered useless. Most search engines i
 Eg: I am tired.   
 
 After cleaning ( tired ) only that word is considered.
+
 . under which emotion does it comes will be verified and gives the output which kind of emotion it is.
 
 
