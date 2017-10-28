@@ -70,9 +70,12 @@ Stopwords are words that are generally considered useless. Most search engines i
 * Tweets will be verified word to word so that it will give result about the tweet whether it is positive or negative or neutral.
 * Polarity will be looking after this and if there increases more than 1.0 then it will be treated as positive else negative.
 * Next  is finding the emotions
+
 . word list is to be collected which consists of emotions like happy  ,sad, angry, surprise ,love.
+
 . Data cleaning is to be done  for the words which we got from tweets.
 Eg: I am tired.   
+
 After cleaning ( tired ) only that word is considered.
 . under which emotion does it comes will be verified and gives the output which kind of emotion it is.
 
