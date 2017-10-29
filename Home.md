@@ -37,6 +37,13 @@ In today’s world, Social Networking websites like Twitter, Facebook, Tumbler, 
 *   nltk.download(“stopwords”)
 *   nltk.download(“punkt”)
 
+**Search API of Twitter**
+
+The Twitter Search API is part of Twitter’s REST API. It allows queries against the indices of recent or popular Tweets and behaves similarly to, but not exactly like the Search feature available in Twitter mobile or web clients, such as Twitter.com search. The Twitter Search API searches against a sampling of recent Tweets published in the past 7 days.
+Before getting involved, it’s important to know that the Search API is focused on relevance and not completeness. This means that some Tweets and users may be missing from search results. If you want to match for completeness you should consider using a Streaming API instead.
+
+
+
 **LIBRARIES USED:**
 
 **TEXT BLOB:**
